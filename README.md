@@ -5,7 +5,7 @@ This is a freelance project developed for **Rashi Films**, an event and video pr
 ## 📌 Live Preview
 
 🚀 [Visit Website](https://rky3299.github.io/rashi-films/)  
-*(If deployed — replace with actual URL)*
+
 
 ---
 
