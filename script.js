@@ -5,8 +5,8 @@ const navLink = document.querySelectorAll(".nav-link")
 
 navLink.forEach(link =>
     link.addEventListener("click", () => {
-        navMenu.classList.add('hidden')
-    })
+        navMenu.classList.add('hiddenn')
+    }) 
 )
 
 closeIcon.addEventListener("click", () => {
